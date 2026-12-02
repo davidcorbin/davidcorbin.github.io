@@ -1,0 +1,11 @@
+# David Corbin
+
+> Personal homepage of David Corbin — engineer, programmer, and musician.
+
+## Links
+
+- [Software by David Corbin](https://software.davcor.co/): Free desktop apps for Mac and Windows ([llms.txt](https://software.davcor.co/llms.txt))
+- [Redline](https://software.davcor.co/redline/): Fast git review app for working with AI agents ([Markdown](https://software.davcor.co/redline/index.md))
+- [Seamless](https://software.davcor.co/seamless/): Run Windows apps from your PC as Mac apps, no VM ([Markdown](https://software.davcor.co/seamless/index.md))
+- [GitHub](https://github.com/davidcorbin): Source code and Homebrew tap
+- [Email](mailto:david@davcor.co): Contact David Corbin
